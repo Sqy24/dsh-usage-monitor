@@ -1,0 +1,5 @@
+- insert:
+    - id: dsh-usage-monitor
+      name: '@local/dsh-usage-monitor'
+      config:
+        refreshSeconds: 15

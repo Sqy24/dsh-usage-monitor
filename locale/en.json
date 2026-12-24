@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DSH Usage Monitor",
+    "description": "Adds a Usage Monitor entry to the sidebar. Open it to explore local session token usage, cache hit rate, time to first token, generation speed, context usage, and breakdowns by model, workspace, session, and individual call. Read-only and offline, with no extra copy of your data and no account quota pools that DSH does not expose.",
+    "detail": "docs/DETAIL.md"
+  }
+}
