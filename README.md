@@ -19,7 +19,7 @@ This checkout was installed through DSH's Plugin Manager. To add it to another p
 2. In DSH open **Plugins → Add plugin** and choose that local directory, or point the Plugin Manager at the directory.
 3. Open **Usage monitor** from the sidebar.
 
-Requires DSH `^0.3.0-rc.4` (the running desktop version used to build and verify this copy). The Client is web-only (`dsh.client.platform: web`).
+Supports DSH `^0.3.0-rc.4` and `^0.4.0-rc.1`; the current release is verified on `0.4.0-rc.1`. The Client is web-only (`dsh.client.platform: web`).
 
 ## Metric definitions
 
